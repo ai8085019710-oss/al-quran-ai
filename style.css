@@ -1,0 +1,504 @@
+
+/* =========================================
+   AL-QURAN AI
+   MODERN ISLAMIC APPLICATION DESIGN
+   ========================================= */
+
+:root {
+  --navy: #092B57;
+  --deep-navy: #061B38;
+  --blue: #0866C6;
+  --emerald: #087F5B;
+  --light-emerald: #DDF5EB;
+  --gold: #E9B949;
+  --white: #FFFFFF;
+  --background: #F4F7FB;
+  --text: #263449;
+  --muted: #718096;
+  --border: #E3EAF2;
+  --shadow: 0 8px 25px rgba(9, 43, 87, 0.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* HEADER */
+
+.app-header {
+  width: 100%;
+  min-height: 76px;
+  padding: 15px 7%;
+  background: var(--deep-navy);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 100;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--white);
+}
+
+.brand strong {
+  color: var(--gold);
+}
+
+.brand-icon {
+  color: var(--gold);
+  font-size: 32px;
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 27px;
+}
+
+/* NAVIGATION */
+
+.main-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 13px 5%;
+  background: var(--navy);
+  color: white;
+}
+
+.main-navigation a {
+  padding: 9px 17px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.main-navigation a:hover {
+  background: var(--emerald);
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 440px;
+  padding: 65px 8%;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(233,185,73,0.17), transparent 25%),
+    linear-gradient(135deg, #061B38, #092B57 65%, #087F5B);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.welcome-label {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 55px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.hero-content > p {
+  max-width: 540px;
+  font-size: 16px;
+  color: #E0EAF5;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-block;
+  padding: 13px 23px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.primary-button {
+  background: var(--gold);
+  color: var(--deep-navy);
+  box-shadow: 0 5px 15px rgba(233,185,73,0.25);
+}
+
+.primary-button:hover {
+  transform: translateY(-3px);
+  background: #F5D17A;
+}
+
+.secondary-button {
+  border: 1px solid rgba(255,255,255,0.6);
+  color: white;
+}
+
+.secondary-button:hover {
+  background: white;
+  color: var(--navy);
+}
+
+.hero-decoration {
+  width: 230px;
+  height: 230px;
+  min-width: 230px;
+  border: 2px solid rgba(233,185,73,0.6);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255,255,255,0.05);
+  box-shadow:
+    0 0 40px rgba(233,185,73,0.12),
+    inset 0 0 30px rgba(255,255,255,0.04);
+}
+
+.hero-decoration span {
+  font-size: 85px;
+  color: var(--gold);
+}
+
+.hero-decoration p {
+  font-family: 'Amiri', serif;
+  font-size: 24px;
+  color: white;
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+  padding: 65px 7%;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading span {
+  color: var(--emerald);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  font-size: 30px;
+  margin: 8px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* FEATURE CARDS */
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.feature-card {
+  background: white;
+  padding: 27px 22px;
+  border-radius: 15px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: 0.3s ease;
+  display: block;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--emerald);
+  box-shadow: 0 13px 30px rgba(9,43,87,0.13);
+}
+
+.feature-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--light-emerald);
+  color: var(--emerald);
+  font-size: 26px;
+  margin-bottom: 17px;
+}
+
+.feature-card h3 {
+  color: var(--navy);
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.feature-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* LANGUAGE SECTION */
+
+.language-section {
+  text-align: center;
+  padding: 45px 20px;
+  background: white;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.language-section h2 {
+  color: var(--navy);
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.language-section > p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.language-options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.language-options span {
+  padding: 10px 25px;
+  border-radius: 30px;
+  background: var(--light-emerald);
+  color: var(--emerald);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* FOOTER */
+
+.app-footer {
+  background: var(--deep-navy);
+  color: #DCE6F2;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer-brand {
+  color: var(--gold);
+  font-size: 23px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.app-footer p {
+  font-size: 12px;
+  margin: 7px 0;
+  color: #C4D2E3;
+}
+
+.app-footer small {
+  display: block;
+  margin-top: 22px;
+  color: #AAB9CB;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 850px) {
+  .hero {
+    padding: 55px 6%;
+  }
+
+  .hero-decoration {
+    width: 180px;
+    height: 180px;
+    min-width: 180px;
+  }
+
+  .hero-decoration span {
+    font-size: 65px;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+  .app-header {
+    min-height: 65px;
+    padding: 12px 5%;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .brand-icon {
+    font-size: 27px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-navigation {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px 5%;
+  }
+
+  .main-navigation.open {
+    display: flex;
+  }
+
+  .main-navigation a {
+    text-align: center;
+    padding: 12px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 48px 6%;
+    text-align: center;
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .hero-content > p {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-decoration {
+    width: 150px;
+    height: 150px;
+    min-width: 150px;
+  }
+
+  .hero-decoration span {
+    font-size: 55px;
+  }
+
+  .hero-decoration p {
+    font-size: 20px;
+  }
+
+  .welcome-section {
+    padding: 45px 5%;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .feature-card {
+    padding: 22px;
+  }
+
+  .language-section {
+    padding: 35px 15px;
+  }
+
+  .app-footer {
+    padding: 35px 15px;
+  }
+}
+
+/* SMALL PHONE SUPPORT */
+
+@media (max-width: 360px) {
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .primary-button,
+  .secondary-button {
+    padding: 11px 15px;
+    font-size: 12px;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+}
